@@ -660,7 +660,6 @@ OmegaCatoidsQuantales
 Oneway2Hiding
 OpSets
 Open_Induction
-Optics
 Optimal_BST
 Orbit_Stabiliser
 Order_Lattice_Props
@@ -867,7 +866,6 @@ Set_Reconciliation
 Sets_Revisited
 Shadow_DOM
 Shadow_SC_DOM
-Shallow_Expressions
 Shivers-CFA
 ShortestPath
 Show
@@ -1031,7 +1029,6 @@ XML
 Youngs_Inequality
 ZF_finite
 ZFC_in_HOL
-Z_Toolkit
 Zeckendorf
 Zeta_3_Irrational
 Zeta_Function
